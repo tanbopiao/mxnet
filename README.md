@@ -141,3 +141,16 @@ Tianqi Chen, Mu Li, Yutian Li, Min Lin, Naiyan Wang, Minjie Wang, Tianjun Xiao,
 Bing Xu, Chiyuan Zhang, and Zheng Zhang.
 [MXNet: A Flexible and Efficient Machine Learning Library for Heterogeneous Distributed Systems](https://github.com/dmlc/web-data/raw/master/mxnet/paper/mxnet-learningsys.pdf).
 In Neural Information Processing Systems, Workshop on Machine Learning Systems, 2015
+
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-12-01 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：apache/mxnet（已归档（Apache 基金会退役进阁楼），末次提交 2023-10）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：基金会级深度学习框架的保存样本：多后端（CPU/GPU）内核、动态/静态双图、多语言绑定的完整实现，Apache 退役流程样本
+- 保存价值：框架多语言绑定与双图范式的工程参照；Apache 孵化到退役全生命周期的治理样本
+- 利用方案：深读（双图与多语言绑定）；基金会治理与退役流程研究；考题待提炼
